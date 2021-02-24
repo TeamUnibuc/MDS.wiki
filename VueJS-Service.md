@@ -9,7 +9,7 @@
 
 - __Now you can *serve* the app__
 - Start serving the app with `yarn serve`
-* Note: `serve`-ing the frontend is not designed for production, i.e. it shares source maps and non minified code. In big lines, this command does: (what we know / reverse engineered)
+ * Note: `serve`-ing the frontend is not designed for production, i.e. it shares source maps and non minified code. In big lines, this command does: (what we know / reverse engineered)
 
    * This command starts the VueJS Frontend (with its respective nodeJS backend) with the help of the `vue-cli-service` which does a few more things because web is web and you need to compile `TS` code into `JS`.
    
