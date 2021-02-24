@@ -1,6 +1,6 @@
 Welcome to the Fight-Bots wiki!
 
-* [User Stories](TeamUnibuc/MDS/wiki/User-Stories)
+* [User Stories](https://github.com/TeamUnibuc/MDS/wiki/User-Stories)
 * Presentation of the Fight-Bots website.
 * UML diagram of the software.
 * Back-end service: Grader.
