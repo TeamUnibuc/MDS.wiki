@@ -1,0 +1,10 @@
+Welcome to the Fight-Bots wiki!
+
+The wiki is divided into 4 components:
+* Presentation of the Fight-Bots website.
+* UML diagram of the software.
+* Back-end service: Grader.
+* Back-end service: API.
+* Front-end service: VueJS.
+* Security and Privacy.
+* Development.
