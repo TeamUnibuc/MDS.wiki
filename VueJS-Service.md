@@ -5,7 +5,7 @@
 ## Lifecycle of the VueJS Frontend
 
 - Installing `NPM` packages.  Usually with `yarn`
-- Populate the `.env` file. 
+- Populate the `.env` file. More details [here](https://github.com/TeamUnibuc/MDS/wiki/VueJS-Service#how-env-and-environment-variables-work)
 
 - __Now you can *serve* the app__
 - Start serving the app with `yarn serve`
