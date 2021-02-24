@@ -7,4 +7,4 @@ The wiki is divided into 4 components:
 * Back-end service: API.
 * Front-end service: VueJS.
 * [Security and Privacy](https://github.com/TeamUnibuc/MDS/wiki/Security-and-Privacy).
-* Development.
+* [Development](https://github.com/TeamUnibuc/MDS/wiki/Development).
