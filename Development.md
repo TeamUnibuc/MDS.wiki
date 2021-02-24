@@ -1,5 +1,4 @@
 # Index:
-* [User Stories](https://github.com/TeamUnibuc/MDS/wiki/User-Stories)
 * [Projects](#Projects)
 
 # Projects
