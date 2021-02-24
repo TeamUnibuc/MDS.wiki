@@ -2,7 +2,7 @@ Welcome to the Fight-Bots wiki!
 
 * [User Stories](https://github.com/TeamUnibuc/MDS/wiki/User-Stories)
 * Presentation of the Fight-Bots website.
-* UML diagram of the software.
+* [UML diagram of the software.](https://github.com/TeamUnibuc/MDS/wiki/Design-and-UML-Diagrams)
 * Back-end service: Grader.
 * Back-end service: API.
 * Front-end service: VueJS.
