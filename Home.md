@@ -6,5 +6,5 @@ The wiki is divided into 4 components:
 * Back-end service: Grader.
 * Back-end service: API.
 * Front-end service: VueJS.
-* Security and Privacy.
+* [Security and Privacy](Security and Privacy).
 * Development.
