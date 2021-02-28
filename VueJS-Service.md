@@ -36,7 +36,7 @@ Environment variables are values that your shell remembers for you, or if you ar
 
 ### How we use them
 
-Because running the app in production is different than just deve,oping or testing, we also want to control our code without rewriting code or having to recompile it just to hide some prints. This is where environment variables come in. You can know programmatically if you are in "`production`" or "`development`", and also many other "settings"
+Because running the app in production is different than just developing or testing, we also want to control our code without rewriting code or having to recompile it just to hide some prints. This is where environment variables come in. You can know programmatically if you are in "`production`" or "`development`", and also many other "settings"
 
 In the frontend and backend folders of our project, we use a standard way to store environment variables, which is in a file named `.env` in the top-level directory. (Sibling to package.json for example)
 
