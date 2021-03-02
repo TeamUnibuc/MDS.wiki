@@ -23,7 +23,7 @@ use <db_name>
 db.createUser(
   {
     user: "myTester",
-    pwd:  "some_Password",   // or cleartext password
+    pwd:  "some_Password", 
     roles: [ { role: "readWrite", db: "<db_name>" },
              { role: "read", db: "reporting" } ]
   }
