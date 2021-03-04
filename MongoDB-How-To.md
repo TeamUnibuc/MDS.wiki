@@ -18,7 +18,7 @@ db.auth("<admin_user>", "<admin_password>")
 
 - Note: You can find all the current credentials including admin password in the drive folder [here](https://drive.google.com/drive/u/0/folders/1lZrBoTJ3CGJf8LrWeDbQiua3xe0SgNBY)
 
-```JSON
+```JavaScript
 use <db_name>
 db.createUser(
   {
