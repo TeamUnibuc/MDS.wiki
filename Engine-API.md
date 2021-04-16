@@ -46,7 +46,7 @@ The engine will respond with another stringified `JSON`.
 If the compilation is unsuccessful, then the following `JSON` is sent back:
 ```JSON
 {
-    "status": "CompilationError",
+    "status": "compilation_error",
     "file": "engine / bot_0 / bot_1 ...",
     "compilation_message": "g++ compilation message"
 }
