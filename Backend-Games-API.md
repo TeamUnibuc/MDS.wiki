@@ -73,7 +73,7 @@ The only difference is that the `game_id` field doesn't exist if the game is a n
 If the user is an administrator or is the creator of the game, then he can additionally download the game engine and bots.
 
  * Permissions required: Creator of the game or administrator
- * Address: `/api/Games/Admin`
+ * Address: `/api/Games/Sources`
  * Request `JSON`:
 ```JSON
     {
@@ -93,3 +93,23 @@ If the user is an administrator or is the creator of the game, then he can addit
     }
 ```
 
+
+# Delete a game
+
+If the user is an administrator or is the creator of the game, then he can delete the game.
+
+ * Permissions required: Creator of the game or administrator
+ * Address: `/api/Games/Delete`
+ * Request `JSON`:
+```JSON
+    {
+        "game_id": "Id of the game",
+    }
+``` 
+ * Response `JSON`:
+```JSON
+    {
+        "error_message": "Reason why the action failed. Doesn't exist if successful",
+        "status": "'ok' if successful, 'fail' if not",
+    }
+```
