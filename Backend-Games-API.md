@@ -1,6 +1,6 @@
 This page presents the API presented by the backend for the Games.
 
-# Retreive a List of Games
+# Retrieve a List of Games
 
 Games can be ordered in multiple ways:
  * By the date the game was added.
