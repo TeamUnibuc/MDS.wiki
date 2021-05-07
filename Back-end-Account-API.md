@@ -44,6 +44,7 @@ This page presents the API presented by the backend for the account settings.
         "last_name": "New last name, doesn't exist if last name is not changed",
         "email": "email of the user",
         "date_joined": "date the user joined",
+        "user_id": "id of the user",
 
         "email_is_visible": "true if user's email is public",
         "email_is_visible": true,
