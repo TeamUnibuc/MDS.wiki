@@ -2,6 +2,12 @@ This page presents the API presented by the backend for the Games.
 
 # Retreive a List of Games
 
+Games can be ordered in multiple ways:
+ * By the date the game was added.
+ * By the number of people who submitted a bot.
+ * By the number of people who solved the game.
+ * Increasing / decreasing.
+
  * Permissions required: None
  * Address: `/api/Games/GetAll`
  * Request `JSON`:
@@ -11,6 +17,9 @@ This page presents the API presented by the backend for the Games.
         "requested_games": 10,
         "request_offset": "Number of games to skip (for pagination)",
         "request_offset": 0,
+
+        "order_by": "By default is 'solved'. Option: 'date' / 'solved' / 'submissions'",
+        "result_order": "'increasing' or 'decreasing'. By default 'decreasing'",
     }
 ````
  * Response `JSON`:
