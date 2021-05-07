@@ -1,4 +1,10 @@
+# Introduction
 Welcome to the Fight-Bots wiki!
+
+This wiki is mainly focused on the technical side of the application, describing the APIs, UML diagrams, database schemas etc.
+
+# Components
+The main components of the wiki are:
 
 * [User Stories](https://github.com/TeamUnibuc/MDS/wiki/User-Stories)
 * Presentation of the Fight-Bots website.
