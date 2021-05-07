@@ -29,12 +29,12 @@ This page presents the API presented by the backend for the Games.
     }
 ```
 
-### Create or Update a Game
+# Create or Update a Game
 
 The syntax used for creating and updating games is similar, and the API is the same.
 The only difference is that the `game_id` field doesn't exist if the game is a new one.
 
- * Permissions required: Creator of the game for `Update`, signed-in for `Create`
+ * Permissions required: Creator of the game or administrator for `Update`, signed-in for `Create`
  * Address: `/api/Games/Alter`
  * Request `JSON`:
 ```JSON
@@ -44,10 +44,43 @@ The only difference is that the `game_id` field doesn't exist if the game is a n
         "game_id": "Id of the game. Doesn't exist if the game is a new one",
         "game_engine": "Engine of the game. Optional if the game is an update",
         "opfficial_bots": "Optional if the game is an update",
-        "official_bots: [
+        "official_bots": [{
             "bot_name": "Name of the bot (e.g. 'Naive Greedy'). Optional",
             "bot_code": "Code of the bot in C++",
-        ]
+        }]
     }
 ``` 
  * Response `JSON`:
+```JSON
+    {
+        "error_message": "Reason why the action failed. Doesn't exist if successful",
+        "status": "'ok' if successful, 'fail' if not",
+        "game_id": "game id of the created / updated game. Exists if the action is successful",
+    }
+```
+
+# Additional Game Details
+
+If the user is an administrator or is the creator of the game, then he can additionally download the game engine and bots.
+
+ * Permissions required: Creator of the game or administrator
+ * Address: `/api/Games/Admin`
+ * Request `JSON`:
+```JSON
+    {
+        "game_id": "Id of the game",
+    }
+``` 
+ * Response `JSON`:
+```JSON
+    {
+        "error_message": "Reason why the action failed. Doesn't exist if successful",
+        "status": "'ok' if successful, 'fail' if not",
+        "game_engine": "Engine of the game",
+        "official_bots": [{
+            "bot_name": "Name of the bot (e.g. 'Naive Greedy'). Optional",
+            "bot_code": "Code of the bot in C++",
+        }]
+    }
+```
+
