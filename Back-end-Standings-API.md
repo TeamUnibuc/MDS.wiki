@@ -47,6 +47,7 @@ Standings for a problem can be ordered in multiple ways:
         }],
     }
 ```
+
 # Retrieve Global Standings
 
 Global standings can be ordered by:
@@ -88,3 +89,61 @@ API of the global standings:
         }],
     }
 ```
+
+# Retrieve User's Standings For A Game
+
+ * Permissions required: Signed in
+ * Address: `/api/Standings/UserGame`
+ * Request `JSON`:
+```JSON
+    {
+        "game_id": "game we request info for",
+    }
+````
+ * Response `JSON`:
+```JSON
+    {
+        "error_message": "Reason why the action failed. Doesn't exist if successful",
+        "status": "'ok' if successful, 'fail' if not",
+
+        "has_submissions": "true of the user has at least one submission",
+        "has_submissions": true,
+        
+        "submissions_count": "number of submissions made by the user",
+        "submissions_count: 10,
+        
+        "rank": "position of the user in the game ranking",
+        "rank": 4,
+
+        "best_submission_id":  "Id of the best submission",
+    }
+```
+
+**NOTE:** if the user didn't submit anything to the game, then `submissions_count`, `rank` and `best_sumission_id` won't exist.
+
+
+# Retrieve User's Global Standings
+
+ * Permissions required: Signed in
+ * Address: `/api/Standings/UserGlobal`
+ * Request `JSON`:
+```JSON
+    {
+
+    }
+````
+ * Response `JSON`:
+```JSON
+    {
+        "submissions": "number of submissions",
+        "submissions": 2,
+        "defeated_bots": "number of defeated bots",
+        "defeated_bots": 34,
+        "score": "score of the player",
+        "score": 123.45,
+        "rank": "rank of the user, based on the score",
+    }
+```
+
+**NOTE:** if the user didn't submit anything to the game, then `submissions_count`, `user_ranking` and `best_sumission_id` won't exist.
+
