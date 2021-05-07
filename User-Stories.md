@@ -13,8 +13,8 @@ The user stories we implemented are:
  * [As a user, I want to be able to delete my account, so that all my information becomes private.](https://github.com/TeamUnibuc/MDS/issues/38)
  * [As a user, I want for a game to see all the bots I submitted, together with their ranking, so that I can use the game rankings.](https://github.com/TeamUnibuc/MDS/issues/36)
  * [As a user, I want to be able to see a list of available games, so that I can submit bots to them.](https://github.com/TeamUnibuc/MDS/issues/35)
- * [As a user, I want to be able to login with multiple providers, my account being linked to my email address, so that I can login more easily.](https://github.com/TeamUnibuc/MDS/issues/34).
- * [As a user, I want to be able to use providers such as Google or Facebook.] to sign in.](https://github.com/TeamUnibuc/MDS/issues/31).
+ * [As a user, I want to be able to login with multiple providers, my account being linked to my email address, so that I can login more easily.](https://github.com/TeamUnibuc/MDS/issues/34)
+ * [As a user, I want to be able to use providers such as Google or Facebook to sign in.](https://github.com/TeamUnibuc/MDS/issues/31).
 
 TODO: add all user stories.
 
