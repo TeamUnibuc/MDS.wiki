@@ -34,6 +34,9 @@ Description of the API:
     {
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
+
+        "submissions_found": "number of found submissions",
+        "submissions_found": 314,
         "submissions_returned": "Number of returned submissions",
         "submissions_returned": 10,
 
