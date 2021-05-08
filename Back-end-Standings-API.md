@@ -78,6 +78,8 @@ API of the global standings:
     {
         "entries_returned": "Number of returned games",
         "entries_returned": 10,
+        "entries_found": "number of found entries",
+        "entries_found": 314,
 
         "entries": "List of the entries, in order",
         "entries": [{
