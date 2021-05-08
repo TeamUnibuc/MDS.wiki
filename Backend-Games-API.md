@@ -25,7 +25,7 @@ Games can be ordered in multiple ways:
  * Response `JSON`:
 ```JSON
     {
-        "games_found" "total number of games found",
+        "games_found": "total number of games found",
         "games_found": 314,
         "games_returned": "Number of returned games",
         "games_returned": 10,
