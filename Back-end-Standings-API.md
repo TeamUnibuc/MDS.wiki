@@ -46,6 +46,7 @@ Standings for a problem can be ordered in multiple ways:
             "score": "score of the player",
             "score": 100.3,
             "author_id": "id of user who got this place in the standings",
+            "author_username": "username of the author",
         }],
     }
 ```
@@ -90,6 +91,7 @@ API of the global standings:
             "score": "score of the player",
             "score": 123.45,
             "author_id": "id of user who got this place in the standings",
+            "author_username": "username of the author",
         }],
     }
 ```
