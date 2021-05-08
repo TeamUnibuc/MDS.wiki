@@ -120,6 +120,8 @@ API of the global standings:
         "rank": 4,
 
         "best_submission_id":  "Id of the best submission",
+
+        "submissions": ["ids of the submissions"],
     }
 ```
 
