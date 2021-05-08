@@ -114,7 +114,7 @@ API of the global standings:
         "has_submissions": true,
         
         "submissions_count": "number of submissions made by the user",
-        "submissions_count: 10,
+        "submissions_count": 10,
         
         "rank": "position of the user in the game ranking",
         "rank": 4,
