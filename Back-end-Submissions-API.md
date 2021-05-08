@@ -89,7 +89,9 @@ Description of the API:
         "results": [{
             "logs": "logs of the fight",
             "won": "true or false - booleans, not strings",
-        }]
+        }],
+
+        "finished_evaluation": "true / false -- as booleans, not strings",
     }
 ```
 
