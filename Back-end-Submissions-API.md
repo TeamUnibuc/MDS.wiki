@@ -82,6 +82,8 @@ Description of the API:
         
         "compiled": "Returns whether the submission compiled or not",
         "compiled": true,
+
+        "compilation_message": "Message given by the compiler, in case of compilation error",
         
         "results": "Results of the submission against each bot",
         "results": [{
