@@ -46,6 +46,7 @@ Description of the API:
             "score": "score of the submission",
             "game_id": "id of the game",
             "author_id": "id of creator of the submission",
+            "author_username": "username of the author",
             "submission_id": "id of the submission",
         }],
     }
