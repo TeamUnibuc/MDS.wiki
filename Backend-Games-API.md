@@ -36,6 +36,7 @@ Games can be ordered in multiple ways:
             "statement": "Game statement",
             "game_id": "id of the game",
             "author_id": "id of creator of the game",
+            "author_username": "username of the author",
         }],
     }
 ```
@@ -57,6 +58,7 @@ Games can be ordered in multiple ways:
         "statement": "Game statement",
         "game_id": "id of the game",
         "author_id": "id of creator of the game",
+        "author_username": "username of the author",
     }
 ```
 
