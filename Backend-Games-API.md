@@ -38,6 +38,27 @@ Games can be ordered in multiple ways:
     }
 ```
 
+# Retrieve a Game
+
+ * Permissions required: None
+ * Address: `/api/Games/GetGame`
+ * Request `JSON`:
+```JSON
+    {
+        "game_id": "id of the game",
+    }
+````
+ * Response `JSON`:
+```JSON
+    {
+        "title": "Game title",
+        "statement": "Game statement",
+        "game_id": "id of the game",
+        "author_id": "id of creator of the game",
+    }
+```
+
+
 # Create or Update a Game
 
 The syntax used for creating and updating games is similar, and the API is the same.
