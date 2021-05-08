@@ -96,12 +96,13 @@ API of the global standings:
 
 # Retrieve User's Standings For A Game
 
- * Permissions required: Signed in
- * Address: `/api/Standings/UserGame`
+ * Permissions required: None
+ * Address: `/api/Standings/UserStatsGame`
  * Request `JSON`:
 ```JSON
     {
         "game_id": "game we request info for",
+        "user_id": "id of the user",
     }
 ````
  * Response `JSON`:
@@ -130,12 +131,12 @@ API of the global standings:
 
 # Retrieve User's Global Standings
 
- * Permissions required: Signed in
- * Address: `/api/Standings/UserGlobal`
+ * Permissions required: None
+ * Address: `/api/Standings/UserStatsGlobal`
  * Request `JSON`:
 ```JSON
     {
-
+        "user_id": "id of the user we want to check",
     }
 ````
  * Response `JSON`:
