@@ -78,7 +78,7 @@ The only difference is that the `game_id` field doesn't exist if the game is a n
         "game_id": "Id of the game. Doesn't exist if the game is a new one",
         "author_id": "Id of the author (User Id)",
         "game_engine": "Engine of the game. Optional if the game is an update",
-        "opfficial_bots": "Optional if the game is an update",
+        "official_bots": "Optional if the game is an update",
         "official_bots": [{
             "bot_name": "Name of the bot (e.g. 'Naive Greedy'). Optional",
             "bot_code": "Code of the bot in C++",
