@@ -76,6 +76,7 @@ The only difference is that the `game_id` field doesn't exist if the game is a n
         "title": "Game title",
         "statement": "Game statement",
         "game_id": "Id of the game. Doesn't exist if the game is a new one",
+        "author_id": "Id of the author (User Id)"
         "game_engine": "Engine of the game. Optional if the game is an update",
         "opfficial_bots": "Optional if the game is an update",
         "official_bots": [{
