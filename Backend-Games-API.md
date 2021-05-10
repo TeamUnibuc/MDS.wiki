@@ -15,8 +15,8 @@ Games can be ordered in multiple ways:
     {
         "requested_games": "Number of requested games",
         "requested_games": 10,
-        "request_offset": "Number of games to skip (for pagination)",
-        "request_offset": 0,
+        "requested_offset": "Number of games to skip (for pagination)",
+        "requested_offset": 0,
 
         "order_by": "By default is 'solved'. Option: 'date' / 'solved' / 'submissions'",
         "result_order": "'increasing' or 'decreasing'. By default 'decreasing'",
