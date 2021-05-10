@@ -57,7 +57,9 @@ If the compilation is successful, then the following `JSON` is sent back:
 {
     "status": "ok",
     "logs": "Logs of the fight",
-    "winner": "id of the winner"
+    "winner": "id of the winner",
+    "engine_compilation_message": "compilation message of the engine",
+    "bots_compilation_message": ["compilation message of the bots"],
 }
 ```
 
