@@ -20,8 +20,8 @@ Description of the API:
     {
         "requested_submissions": "Number of requested submissions",
         "requested_submissions": 10,
-        "request_offset": "Number of submissions to skip (for pagination)",
-        "request_offset": 0,
+        "requested_offset": "Number of submissions to skip (for pagination)",
+        "requested_offset": 0,
         
         "game_id": "If exists, the submissions have to be made to this game",
         "user_id": "If exists, the submissions have to be made by the user",
