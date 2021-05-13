@@ -36,7 +36,7 @@ Games can be ordered in multiple ways:
             "Description": "Game statement",
             "_id": "id of the game",
             "AuthorID": "id of creator of the game",
-            "author_username": "username of the author (we do not give this yet)",
+            "author_username": "username of the author (not yet implemented)",
         }],
     }
 ```
@@ -61,7 +61,7 @@ Games can be ordered in multiple ways:
             "Description": "Game statement",
             "_id": "id of the game",
             "AuthorID": "id of creator of the game",
-            "author_username": "username of the author (we do not give this yet)",
+            "author_username": "username of the author (not yet implemented)",
         }
     }
 ```
@@ -117,8 +117,11 @@ If the user is an administrator or is the creator of the game, then he can addit
         "status": "'ok' if successful, 'fail' if not",
         "game_engine": "Engine of the game",
         "official_bots": [{
-            "bot_name": "Name of the bot (e.g. 'Naive Greedy'). Optional",
-            "bot_code": "Code of the bot in C++",
+            "bot_name": "Name of the bot (e.g. 'Naive Greedy'). Optional (not yet implemented)",
+            "Code": "Code of the bot in C++",
+            "DateSubmitted": "When the bot was submitted",
+            "AuthorID": "ID of the author",
+            "CompilationMessage": "Compilation message",
         }]
     }
 ```
