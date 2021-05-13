@@ -4,7 +4,7 @@ This page presents the API presented by the backend for the Games.
 
 Games can be ordered in multiple ways:
  * By the date the game was added.
- * By the number of people who submitted a bot.
+ * By the number of submissions made to the game.
  * By the number of people who solved the game.
  * Increasing / decreasing.
 
@@ -32,11 +32,11 @@ Games can be ordered in multiple ways:
 
         "games": "List of the games, in order",
         "games": [{
-            "title": "Game title",
-            "statement": "Game statement",
-            "game_id": "id of the game",
-            "author_id": "id of creator of the game",
-            "author_username": "username of the author",
+            "Name": "Game title",
+            "Description": "Game statement",
+            "_id": "id of the game",
+            "AuthorID": "id of creator of the game",
+            "author_username": "username of the author" (we do not give this yet),
         }],
     }
 ```
