@@ -54,11 +54,15 @@ Games can be ordered in multiple ways:
  * Response `JSON`:
 ```JSON
     {
-        "title": "Game title",
-        "statement": "Game statement",
-        "game_id": "id of the game",
-        "author_id": "id of creator of the game",
-        "author_username": "username of the author",
+        "error_message": "Reason why the action failed. Doesn't exist if successful",
+        "status": "'ok' if successful, 'fail' if not",
+        "game": {
+            "Name": "Game title",
+            "Description": "Game statement",
+            "_id": "id of the game",
+            "AuthorID": "id of creator of the game",
+            "author_username": "username of the author (we do not give this yet)",
+        }
     }
 ```
 
