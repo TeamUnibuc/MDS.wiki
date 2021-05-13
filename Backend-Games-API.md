@@ -117,6 +117,7 @@ If the user is an administrator or is the creator of the game, then he can addit
         "status": "'ok' if successful, 'fail' if not",
         "game_engine": "Engine of the game",
         "official_bots": [{
+            "_id": "id of the bot",
             "BotName": "Name of the bot (e.g. 'Naive Greedy').",
             "BotRank": "Rank of the bot",
             "Code": "Code of the bot in C++",
