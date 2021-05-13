@@ -36,7 +36,7 @@ Games can be ordered in multiple ways:
             "Description": "Game statement",
             "_id": "id of the game",
             "AuthorID": "id of creator of the game",
-            "author_username": "username of the author" (we do not give this yet),
+            "author_username": "username of the author (we do not give this yet)",
         }],
     }
 ```
