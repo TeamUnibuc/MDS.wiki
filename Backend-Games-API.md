@@ -32,10 +32,10 @@ Games can be ordered in multiple ways:
 
         "games": "List of the games, in order",
         "games": [{
-            "Name": "Game title",
-            "Description": "Game statement",
-            "_id": "id of the game",
-            "AuthorID": "id of creator of the game",
+            "title": "Game title",
+            "statement:" "Game statement",
+            "game_id": "id of the game",
+            "author_id": "id of creator of the game",
             "author_username": "username of the author (not yet implemented)",
         }],
     }
@@ -117,13 +117,13 @@ If the user is an administrator or is the creator of the game, then he can addit
         "status": "'ok' if successful, 'fail' if not",
         "game_engine": "Engine of the game",
         "official_bots": [{
-            "_id": "id of the bot",
-            "BotName": "Name of the bot (e.g. 'Naive Greedy').",
-            "BotRank": "Rank of the bot",
-            "Code": "Code of the bot in C++",
-            "DateSubmitted": "When the bot was submitted",
-            "AuthorID": "ID of the author",
-            "CompilationMessage": "Compilation message",
+            "bot_id": "id of the bot",
+            "bot_name": "Name of the bot (e.g. 'Naive Greedy').",
+            "bot_rank": "Rank of the bot",
+            "code": "Code of the bot in C++",
+            "date_submitted": "When the bot was submitted",
+            "author_id": "ID of the author",
+            "compilation_message": "Compilation message",
         }]
     }
 ```
