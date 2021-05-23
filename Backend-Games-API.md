@@ -33,7 +33,7 @@ Games can be ordered in multiple ways:
         "games": "List of the games, in order",
         "games": [{
             "title": "Game title",
-            "statement:" "Game statement",
+            "statement": "Game statement",
             "game_id": "id of the game",
             "author_id": "id of creator of the game",
             "author_username": "username of the author (not yet implemented)",
