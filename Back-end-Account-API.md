@@ -9,10 +9,10 @@ This page presents the API presented by the backend for the account settings.
  * Request `JSON`:
 ```JSON
     {
-        "first_name": "New first name, doesn't exist if first name is not changed",
-        "last_name": "New last name, doesn't exist if last name is not changed",
+        "FirstName": "New first name, doesn't exist if first name is not changed",
+        "LastName": "New last name, doesn't exist if last name is not changed",
 
-        "username": "username of the user",        
+        "Username": "username of the user",        
 
         "email_is_visible": "true if user's email is public",
         "email_is_visible": true,
@@ -42,14 +42,14 @@ This page presents the API presented by the backend for the account settings.
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
 
-        "first_name": "New first name, doesn't exist if first name is not changed",
-        "last_name": "New last name, doesn't exist if last name is not changed",
-        "email": "email of the user",
-        "date_joined": "date the user joined",
-        "user_id": "id of the user",
+        "FirstName": "New first name, doesn't exist if first name is not changed",
+        "LastName": "New last name, doesn't exist if last name is not changed",
+        "Email": "email of the user",
+        "DateJoined": "date the user joined",
+        "UserID": "id of the user",
 
-        "email_is_visible": "true if user's email is public",
-        "email_is_visible": true,
+        "EmailIsVisible": "true if user's email is public",
+        "EmailIsVisible": true,
     }
 ```
 
