@@ -23,8 +23,8 @@ Description of the API:
         "requested_offset": "Number of submissions to skip (for pagination)",
         "requested_offset": 0,
         
-        "game_id": "If exists, the submissions have to be made to this game",
-        "user_id": "If exists, the submissions have to be made by the user",
+        "GameID": "If exists, the submissions have to be made to this game",
+        "UserId": "If exists, the submissions have to be made by the user",
         "order_by": "By default is 'date'. Option: 'date' / 'score'",
         "result_order": "'increasing' or 'decreasing'. By default 'decreasing'",
     }
@@ -42,12 +42,12 @@ Description of the API:
 
         "submissions": "List of the submissions, in order",
         "submissions": [{
-            "date": "date of the submission",
-            "score": "score of the submission",
-            "game_id": "id of the game",
-            "author_id": "id of creator of the submission",
-            "author_username": "username of the author",
-            "submission_id": "id of the submission",
+            "Date": "date of the submission",
+            "Score": "score of the submission",
+            "GameID": "id of the game",
+            "AuthorID": "id of creator of the submission",
+            "AuthorUsername": "username of the author",
+            "SubmissionID": "id of the submission",
         }],
     }
 ```
@@ -69,7 +69,7 @@ Description of the API:
  * Request `JSON`:
 ```JSON
     {
-        "submission_id": "Id of the submission",
+        "SubmissionID": "Id of the submission",
     }
 ````
  * Response `JSON`:
@@ -78,11 +78,11 @@ Description of the API:
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
         
-        "date": "date of the submission",
-        "score": "score of the submission",
-        "game_id": "id of the game",
-        "author_id": "id of creator of the submission",
-        "submission_id": "id of the submission",
+        "Date": "date of the submission",
+        "Score": "score of the submission",
+        "GameID": "id of the game",
+        "AuthorID": "id of creator of the submission",
+        "SubmissionID": "id of the submission",
         
         "compiled": "Returns whether the submission compiled or not",
         "compiled": true,
@@ -106,8 +106,8 @@ Description of the API:
  * Request `JSON`:
 ```JSON
     {
-        "game_id": "Id of the game. Doesn't exist if the game is a new one",
-        "submission_code": "C++ code of the submission",
+        "GameID": "Id of the game. Doesn't exist if the game is a new one",
+        "SubmissionCode": "C++ code of the submission",
     }
 ``` 
  * Response `JSON`:
@@ -115,7 +115,7 @@ Description of the API:
     {
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
-        "submission_id": "id of the submission if successful",
+        "SubmissionID": "id of the submission if successful",
     }
 ```
 
