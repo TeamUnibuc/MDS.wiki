@@ -32,11 +32,11 @@ Games can be ordered in multiple ways:
 
         "games": "List of the games, in order",
         "games": [{
-            "title": "Game title",
-            "statement": "Game statement",
-            "game_id": "id of the game",
-            "author_id": "id of creator of the game",
-            "author_username": "username of the author (not yet implemented)",
+            "Name": "Game title",
+            "Description": "Game statement",
+            "GameID": "id of the game",
+            "AuthorID": "id of creator of the game",
+            "AuthorUsername": "username of the author (not yet implemented)",
         }],
     }
 ```
@@ -48,7 +48,7 @@ Games can be ordered in multiple ways:
  * Request `JSON`:
 ```JSON
     {
-        "game_id": "id of the game",
+        "GameID": "id of the game",
     }
 ````
  * Response `JSON`:
@@ -57,11 +57,11 @@ Games can be ordered in multiple ways:
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
         "game": {
-            "title": "Game title",
-            "statement": "Game statement",
-            "game_id": "id of the game",
-            "author_id": "id of creator of the game",
-            "author_username": "username of the author (not yet implemented)",
+            "Name": "Game title",
+            "Description": "Game statement",
+            "GameID": "id of the game",
+            "AuthorID": "id of creator of the game",
+            "AuthorUsername": "username of the author (not yet implemented)",
         }
     }
 ```
@@ -77,15 +77,15 @@ The only difference is that the `game_id` field doesn't exist if the game is a n
  * Request `JSON`:
 ```JSON
     {
-        "title": "Game title",
-        "statement": "Game statement",
-        "game_id": "Id of the game. Doesn't exist if the game is a new one",
-        "author_id": "Id of the author (User Id)",
-        "game_engine": "Engine of the game. Optional if the game is an update",
-        "official_bots": "Optional if the game is an update",
-        "official_bots": [{
-            "bot_name": "Name of the bot (e.g. 'Naive Greedy'). Optional",
-            "bot_code": "Code of the bot in C++",
+        "Name": "Game title",
+        "Description": "Game statement",
+        "GameID": "Id of the game. Doesn't exist if the game is a new one",
+        "AuthorID": "Id of the author (User Id)",
+        "GameEngine": "Engine of the game. Optional if the game is an update",
+        "OfficialGameBots": "Optional if the game is an update",
+        "OfficialGameBots": [{
+            "BotName": "Name of the bot (e.g. 'Naive Greedy'). Optional",
+            "BotCode": "Code of the bot in C++",
         }]
     }
 ``` 
@@ -94,7 +94,7 @@ The only difference is that the `game_id` field doesn't exist if the game is a n
     {
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
-        "game_id": "game id of the created / updated game. Exists if the action is successful",
+        "GameID": "game id of the created / updated game. Exists if the action is successful",
     }
 ```
 
@@ -107,7 +107,7 @@ If the user is an administrator or is the creator of the game, then he can addit
  * Request `JSON`:
 ```JSON
     {
-        "game_id": "Id of the game",
+        "GameID": "Id of the game",
     }
 ``` 
  * Response `JSON`:
@@ -115,15 +115,15 @@ If the user is an administrator or is the creator of the game, then he can addit
     {
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
-        "game_engine": "Engine of the game",
-        "official_bots": [{
-            "bot_id": "id of the bot",
-            "bot_name": "Name of the bot (e.g. 'Naive Greedy').",
-            "bot_rank": "Rank of the bot",
-            "code": "Code of the bot in C++",
-            "date_submitted": "When the bot was submitted",
-            "author_id": "ID of the author",
-            "compilation_message": "Compilation message",
+        "GameEngine": "Engine of the game",
+        "OfficialGameBots": [{
+            "BotID": "id of the bot",
+            "BotName": "Name of the bot (e.g. 'Naive Greedy').",
+            "BotRank": "Rank of the bot",
+            "BotCode": "Code of the bot in C++",
+            "DateSubmitted": "When the bot was submitted",
+            "AuthorID": "ID of the author",
+            "CompilationMessage": "Compilation message",
         }]
     }
 ```
@@ -138,7 +138,7 @@ If the user is an administrator or is the creator of the game, then he can delet
  * Request `JSON`:
 ```JSON
     {
-        "game_id": "Id of the game",
+        "GameID": "Id of the game",
     }
 ``` 
  * Response `JSON`:
