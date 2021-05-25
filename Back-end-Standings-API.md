@@ -24,7 +24,7 @@ Standings for a problem can be ordered in multiple ways:
         "requested_entries": 10,
         "request_offset": "Number of entries to skip (for pagination)",
         "request_offset": 0,
-        "game_id": "id of the game we want to get standings to",
+        "GameID": "id of the game we want to get standings to",
 
         "order_by": "By default is 'score'. Option: 'score' / 'submissions'",
         "result_order": "'increasing' or 'decreasing'. By default 'decreasing'",
@@ -43,10 +43,10 @@ Standings for a problem can be ordered in multiple ways:
             "best_sumission_id": "id of the user's best submission",
             "submissions": "number of submissions",
             "submissions": 2,
-            "score": "score of the player",
-            "score": 100.3,
-            "author_id": "id of user who got this place in the standings",
-            "author_username": "username of the author",
+            "Points": "score of the player",
+            "Points": 100.3,
+            "AuthorID": "id of user who got this place in the standings",
+            "AuthorUsername": "username of the author",
         }],
     }
 ```
@@ -86,12 +86,12 @@ API of the global standings:
         "entries": [{
             "submissions": "number of submissions",
             "submissions": 2,
-            "defeated_bots": "number of defeated bots",
-            "defeated_bots": 34,
-            "score": "score of the player",
-            "score": 123.45,
-            "author_id": "id of user who got this place in the standings",
-            "author_username": "username of the author",
+            "TotalBotsBeaten": "number of defeated bots",
+            "TotalBotsBeaten": 34,
+            "TotalPoints": "score of the player",
+            "TotalPoints": 123.45,
+            "AuthorID": "id of user who got this place in the standings",
+            "AuthorUsername": "username of the author",
         }],
     }
 ```
@@ -103,8 +103,8 @@ API of the global standings:
  * Request `JSON`:
 ```JSON
     {
-        "game_id": "game we request info for",
-        "user_id": "id of the user",
+        "GameID": "game we request info for",
+        "UserID": "id of the user",
     }
 ````
  * Response `JSON`:
@@ -138,7 +138,7 @@ API of the global standings:
  * Request `JSON`:
 ```JSON
     {
-        "user_id": "id of the user we want to check",
+        "UserID": "id of the user we want to check",
     }
 ````
  * Response `JSON`:
@@ -146,10 +146,10 @@ API of the global standings:
     {
         "submissions": "number of submissions",
         "submissions": 2,
-        "defeated_bots": "number of defeated bots",
-        "defeated_bots": 34,
-        "score": "score of the player",
-        "score": 123.45,
+        "TotalBotsBeaten": "number of defeated bots",
+        "TotalBotsBeaten": 34,
+        "TotalPoints": "score of the player",
+        "TotalPoints": 123.45,
         "rank": "rank of the user, based on the score",
     }
 ```
