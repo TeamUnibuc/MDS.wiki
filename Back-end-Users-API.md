@@ -9,15 +9,15 @@ This page presents the API presented by the backend for the user-related operati
  * Request `JSON`:
 ```JSON
     {
-        "user_id": "id of the user",
+        "UserID": "id of the user",
     }
 ````
  * Response `JSON`:
 ```JSON
     {
-        "first_name": "first name of the user",
-        "last_name": "last name of the user",
-        "date_joined": "date the user joined",
-        "email": "email of the user. Field appears if the email is public",
+        "FirstName": "first name of the user",
+        "LastName": "last name of the user",
+        "DateJoined": "date the user joined",
+        "Email": "email of the user. Field appears if the email is public",
     }
 ```
