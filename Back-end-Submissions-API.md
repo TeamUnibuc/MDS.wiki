@@ -82,6 +82,7 @@ Description of the API:
         "Score": "score of the submission",
         "GameID": "id of the game",
         "AuthorID": "id of creator of the submission",
+        "AuthorUsername": "username of the author",
         "SubmissionID": "id of the submission",
         
         "compiled": "Returns whether the submission compiled or not",
