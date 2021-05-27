@@ -124,7 +124,7 @@ API of the global standings:
 
         "best_submission_id":  "Id of the best submission",
 
-        "submissions": ["ids of the submissions"],
+        "submissionIDs": ["ids of the submissions"],
     }
 ```
 
