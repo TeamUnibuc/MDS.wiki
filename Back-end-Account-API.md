@@ -14,8 +14,8 @@ This page presents the API presented by the backend for the account settings.
 
         "Username": "username of the user",        
 
-        "email_is_visible": "true if user's email is public",
-        "email_is_visible": true,
+        "VisibleEmail": "true if user's email is public",
+        "VisibleEmail": true,
     }
 ````
  * Response `JSON`:
@@ -48,8 +48,8 @@ This page presents the API presented by the backend for the account settings.
         "DateJoined": "date the user joined",
         "UserID": "id of the user",
 
-        "EmailIsVisible": "true if user's email is public",
-        "EmailIsVisible": true,
+        "VisibleEmail": "true if user's email is public",
+        "VisibleEmail": true,
     }
 ```
 
