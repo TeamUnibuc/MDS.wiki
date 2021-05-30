@@ -107,7 +107,7 @@ Description of the API:
  * Request `JSON`:
 ```JSON
     {
-        "GameID": "Id of the game. Doesn't exist if the game is a new one",
+        "GameID": "Id of the game to which the submission was made",
         "SubmissionCode": "C++ code of the submission",
     }
 ``` 
