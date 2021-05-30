@@ -82,10 +82,10 @@ Description of the API:
         "Score": "score of the submission",
         "GameID": "id of the game",
         "AuthorID": "id of creator of the submission",
-        "AuthorUsername": "username of the author",
+        "AuthorUsername": "username of the author (not yet implemented)",
         "SubmissionID": "id of the submission",
         
-        "compiled": "Returns whether the submission compiled or not",
+        "compiled": "Returns whether the submission compiled or not (not yet implemented)",
         "compiled": true,
 
         "compilation_message": "Message given by the compiler, in case of compilation error",
@@ -96,7 +96,7 @@ Description of the API:
             "won": "true or false - booleans, not strings",
         }],
 
-        "finished_evaluation": "true / false -- as booleans, not strings",
+        "finished_evaluation": "true / false -- as booleans, not strings (not yet implemented)",
     }
 ```
 
