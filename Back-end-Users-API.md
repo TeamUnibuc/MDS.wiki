@@ -15,6 +15,8 @@ This page presents the API presented by the backend for the user-related operati
  * Response `JSON`:
 ```JSON
     {
+        "status": "'ok' if the user was found, 'fail' if not",
+
         "FirstName": "first name of the user",
         "LastName": "last name of the user",
         "DateJoined": "date the user joined",
