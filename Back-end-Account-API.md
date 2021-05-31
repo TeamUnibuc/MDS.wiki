@@ -12,7 +12,7 @@ This page presents the API presented by the backend for the account settings.
         "FirstName": "New first name, doesn't exist if first name is not changed",
         "LastName": "New last name, doesn't exist if last name is not changed",
 
-        "Username": "username of the user",        
+        "UserName": "username of the user",        
 
         "VisibleEmail": "true if user's email is public",
         "VisibleEmail": true,
