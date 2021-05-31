@@ -37,6 +37,7 @@ Games can be ordered in multiple ways:
             "GameID": "id of the game",
             "AuthorID": "id of creator of the game",
             "AuthorUsername": "username of the author (not yet implemented)",
+            "Date": "date the game was added",
         }],
     }
 ```
