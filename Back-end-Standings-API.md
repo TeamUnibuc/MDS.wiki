@@ -56,7 +56,7 @@ Standings for a problem can be ordered in multiple ways:
 Global standings can be ordered by:
  * By the number of submissions.
  * By the total score.
- * By the number of defeated bots.
+ * By the number of defeated bots. (not yet implemented)
  * Increasing / decreasing.
 
 API of the global standings:
