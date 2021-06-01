@@ -86,7 +86,7 @@ API of the global standings:
         "entries": [{
             "submissions": "number of submissions",
             "submissions": 2,
-            "TotalBotsBeaten": "number of defeated bots",
+            "TotalBotsBeaten": "number of defeated bots (not yet implemented)",
             "TotalBotsBeaten": 34,
             "TotalPoints": "score of the player",
             "TotalPoints": 123.45,
