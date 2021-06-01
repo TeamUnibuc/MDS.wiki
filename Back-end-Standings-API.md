@@ -46,7 +46,7 @@ Standings for a problem can be ordered in multiple ways:
             "Points": "score of the player",
             "Points": 100.3,
             "AuthorID": "id of user who got this place in the standings",
-            "AuthorUsername": "username of the author (not yet implemented)",
+            "AuthorUsername": "username of the author",
         }],
     }
 ```
