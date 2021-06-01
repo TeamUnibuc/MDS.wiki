@@ -22,8 +22,8 @@ Standings for a problem can be ordered in multiple ways:
     {
         "requested_entries": "Number of requested standings entries",
         "requested_entries": 10,
-        "request_offset": "Number of entries to skip (for pagination)",
-        "request_offset": 0,
+        "requested_offset": "Number of entries to skip (for pagination)",
+        "requested_offset": 0,
         "GameID": "id of the game we want to get standings to",
 
         "order_by": "By default is 'score'. Option: 'score' / 'submissions'",
@@ -67,8 +67,8 @@ API of the global standings:
     {
         "requested_entries": "Number of requested standings entries",
         "requested_entries": 10,
-        "request_offset": "Number of entries to skip (for pagination)",
-        "request_offset": 0,
+        "requested_offset": "Number of entries to skip (for pagination)",
+        "requested_offset": 0,
 
         "order_by": "By default is 'score'. Option: 'score' / 'submissions' / 'defeated'",
         "result_order": "'increasing' or 'decreasing'. By default 'decreasing'",
