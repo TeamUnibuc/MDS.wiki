@@ -113,7 +113,7 @@ API of the global standings:
         "error_message": "Reason why the action failed. Doesn't exist if successful",
         "status": "'ok' if successful, 'fail' if not",
 
-        "has_submissions": "true of the user has at least one submission",
+        "has_submissions": "true if the user has at least one submission",
         "has_submissions": true,
         
         "submissions_count": "number of submissions made by the user",
@@ -128,7 +128,7 @@ API of the global standings:
     }
 ```
 
-**NOTE:** if the user didn't submit anything to the game, then `submissions_count`, `rank` and `best_sumission_id` won't exist.
+**NOTE:** if the user didn't submit anything to the game, then `submissions_count`, `rank`, `best_sumission_id` and `submissionIDs` won't exist.
 
 
 # Retrieve User's Global Standings
