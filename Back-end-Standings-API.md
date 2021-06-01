@@ -9,7 +9,7 @@ By standings, we mean:
 # Retrieve Problem Standings
 
 Standings for a problem can be ordered in multiple ways:
- * By the number of submissions.
+ * By the number of submissions. (not yet implemented)
  * By the score.
  * Increasing / decreasing.
 
@@ -46,7 +46,7 @@ Standings for a problem can be ordered in multiple ways:
             "Points": "score of the player",
             "Points": 100.3,
             "AuthorID": "id of user who got this place in the standings",
-            "AuthorUsername": "username of the author",
+            "AuthorUsername": "username of the author (not yet implemented)",
         }],
     }
 ```
