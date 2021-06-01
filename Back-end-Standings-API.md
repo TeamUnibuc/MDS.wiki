@@ -9,7 +9,7 @@ By standings, we mean:
 # Retrieve Problem Standings
 
 Standings for a problem can be ordered in multiple ways:
- * By the number of submissions. (not yet implemented)
+ * By the number of submissions.
  * By the score.
  * Increasing / decreasing.
 
