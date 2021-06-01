@@ -154,5 +154,4 @@ API of the global standings:
     }
 ```
 
-**NOTE:** if the user didn't submit anything to the game, then `submissions_count`, `user_ranking` and `best_sumission_id` won't exist.
 
