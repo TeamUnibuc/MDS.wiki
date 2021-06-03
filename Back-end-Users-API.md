@@ -29,7 +29,7 @@ This page presents the API presented by the backend for the user-related operati
 # Request User Details
 
  * Permissions required: None
- * Address: `/api/Users/Get`
+ * Address: `/api/Users/GetByUsername`
  * Request `JSON`:
 ```JSON
     {
