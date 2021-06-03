@@ -7,7 +7,7 @@ This wiki is mainly focused on the technical side of the application, describing
 The main components of the wiki are:
 
 * [User Stories](https://github.com/TeamUnibuc/MDS/wiki/User-Stories)
-* Presentation of the Fight-Bots website.
+* [Presentation of the Fight-Bots website](https://github.com/TeamUnibuc/MDS/wiki/Fight-Bots-website).
 * [UML diagram of the software.](https://github.com/TeamUnibuc/MDS/wiki/Design-and-UML-Diagrams)
 * [Back-end service: Grader](https://github.com/TeamUnibuc/MDS/wiki/Engine-API).
 * [Back-end service: API](https://github.com/TeamUnibuc/MDS/wiki/Back-end-API).
