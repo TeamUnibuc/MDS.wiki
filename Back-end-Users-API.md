@@ -21,5 +21,6 @@ This page presents the API presented by the backend for the user-related operati
         "LastName": "last name of the user",
         "DateJoined": "date the user joined",
         "Email": "email of the user. Field appears if the email is public",
+        "Username": "Username of the user"
     }
 ```
