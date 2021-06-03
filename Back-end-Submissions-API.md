@@ -24,7 +24,7 @@ Description of the API:
         "requested_offset": 0,
         
         "GameID": "If exists, the submissions have to be made to this game",
-        "UserId": "If exists, the submissions have to be made by the user",
+        "UserID": "If exists, the submissions have to be made by the user",
         "order_by": "By default is 'date'. Option: 'date' / 'score'",
         "result_order": "'increasing' or 'decreasing'. By default 'decreasing'",
     }
