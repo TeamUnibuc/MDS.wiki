@@ -50,6 +50,8 @@ This page presents the API presented by the backend for the account settings.
 
         "VisibleEmail": "true if user's email is public",
         "VisibleEmail": true,
+
+        "Username": "Username of the user",
     }
 ```
 
