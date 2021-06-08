@@ -84,6 +84,7 @@ Description of the API:
         "AuthorID": "id of creator of the submission",
         "AuthorUsername": "username of the author (not yet implemented)",
         "SubmissionID": "id of the submission",
+        "SubmissionCode": "Code of the submission, if it is visible",
         
         "compiled": "Returns whether the submission compiled or not (not yet implemented)",
         "compiled": true,
