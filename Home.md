@@ -15,3 +15,4 @@ The main components of the wiki are:
 * [Front-end service: VueJS.](https://github.com/TeamUnibuc/MDS/wiki/VueJS-Service)
 * [Security and Privacy](https://github.com/TeamUnibuc/MDS/wiki/Security-and-Privacy).
 * [Development](https://github.com/TeamUnibuc/MDS/wiki/Development).
+* [Notare](https://github.com/TeamUnibuc/MDS/wiki/Notare).
