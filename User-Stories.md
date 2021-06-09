@@ -15,8 +15,10 @@ The user stories we implemented are:
  * [As a user, I want to be able to see a list of available games, so that I can submit bots to them.](https://github.com/TeamUnibuc/MDS/issues/35)
  * [As a user, I want to be able to login with multiple providers, my account being linked to my email address, so that I can login more easily.](https://github.com/TeamUnibuc/MDS/issues/34)
  * [As a user, I want to be able to use providers such as Google or Facebook to sign in.](https://github.com/TeamUnibuc/MDS/issues/31).
-
-TODO: add all user stories.
+ * [As a user when logging in / creating an account I Want to be redirected to a page asking to make my email public on my github profile So that I can login with my github account](https://github.com/TeamUnibuc/MDS/issues/59)
+ * [As a user, I want to be able to submit a new Game so that I and other users can play the game](https://github.com/TeamUnibuc/MDS/issues/39)
+ * [As a user, I want to be able to create a tournament, so that I can compete with friends](https://github.com/TeamUnibuc/MDS/issues/37)
+ * [As a User I want to submit a solution So that I can get a rank in the standing](https://github.com/TeamUnibuc/MDS/issues/74)
 
 # Administrators
 
