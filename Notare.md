@@ -18,7 +18,7 @@ PR-urile noastre pot fi vazute [aici](https://github.com/TeamUnibuc/MDS/pulls?q=
 
 ## Teste automate - 3p
 
-Testele unitare se afla [TODO](...).
+Avem teste unitare [aici](https://github.com/TeamUnibuc/MDS/blob/main/engine/engine_test.py) si [aici](https://github.com/TeamUnibuc/MDS/tree/main/backend/tests).
 Workflow-urile de CI se afla [aici](https://github.com/TeamUnibuc/MDS/tree/main/.github/workflows).
 
 ## Bug Reporting - 1p
